@@ -6,12 +6,13 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/Lucas-Schreiner/vulnerability-management-program)**
-- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+- **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/Lucas-Schreiner/stig-implementations)**
 
 ## 🚨 Threat Hunting and Security Operations
 
 - **[Incident Investigation (Honeypot)](https://github.com/Lucas-Schreiner/honeypot-incident-investigation)**
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Lucas-Schreiner/threat-hunting-scenario-tor)**
+- **[Threat Hunt 14 (Another Day Part 2)](https://github.com/Lucas-Schreiner/Threat-Hunt-14/blob/main/README.md)**
 
 <hr/>
 
