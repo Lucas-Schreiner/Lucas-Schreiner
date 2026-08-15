@@ -11,6 +11,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 ## 🚨 Threat Hunting and Security Operations
 
 - **[Incident Investigation (Honeypot)](https://github.com/Lucas-Schreiner/honeypot-incident-investigation)**
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Lucas-Schreiner/threat-hunting-scenario-tor)**
 
 <hr/>
 
